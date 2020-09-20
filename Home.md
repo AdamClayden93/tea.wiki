@@ -49,7 +49,7 @@ Figure 5. Distribution of target positions per target size, calculated for the 1
 
 # References
 
-Clayden, A. C., Fisher, R. B., & Nuthmann, A. (2020). On the relative (un)importance of foveal vision during letter search in naturalistic scenes. Vision Research, in press.
+Clayden, A. C., Fisher, R. B., & Nuthmann, A. (2020). On the relative (un)importance of foveal vision during letter search in naturalistic scenes. _Vision Research, 177,_ 41-55. https://doi.org/10.1016/j.visres.2020.07.005
 
 Nuthmann, A., Clayden, A. C., & Fisher, R. B. (2020). The effect of target salience and size in visual search within naturalistic scenes under degraded vision [Manuscript submitted for publication].
 
