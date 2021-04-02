@@ -6,8 +6,8 @@ This serves to provide some information about the T.E.A.'s inner workings and ge
 
 > **Can you summarize why T.E.A. was developed and what the main steps for target insertion with T.E.A. are?**
 
-The T.E.A. was developed to aid stimulus generation for eye-tracking experiments on visual search in images of real-world scenes. In our experiments, the target was a letter (e.g., a “T”). The T.E.A. allows researchers to (a) better control for target salience (Clayden, Fisher, & Nuthmann, 2020), and (b) to manipulate the salience of the target (Nuthmann, Clayden, & Fisher, 2020). 
-To evaluate salience, we used a simple local contrast measure; that is, a version of root-mean-square (RMS) contrast. Simply put, we stuck in the T in every possible location (see upper panel in below video) and calculated how much it would stand out from the scene background. The RMS contrast Mo was calculated at each position. Afterwards, the target was inserted and the RMS contrast Mw was computed at each position. By computing ∆C=M_w-M_o at each pixel, we obtained an image map comprising the contrast difference values within the image (see video).
+The T.E.A. was developed to aid stimulus generation for eye-tracking experiments on visual search in images of real-world scenes. In our experiments, the target was a letter (e.g., a “T”). The T.E.A. allows researchers to (a) better control for target salience (Clayden, Fisher, & Nuthmann, 2020), and (b) to manipulate the salience of the target (Nuthmann, Clayden, & Fisher, 2021). 
+To evaluate salience, we used a simple local contrast measure; that is, a version of root-mean-square (RMS) contrast. Simply put, we stuck in the T in every possible location (see upper panel in below video) and calculated how much it would stand out from the scene background. The RMS contrast Mo was calculated at each position. Afterwards, the target was inserted and the RMS contrast Mw was computed at each position. By computing ∆C=M_w-M_o at each pixel, we obtained an image map comprising the contrast difference values within the image (see video). Details are provided in the two publications.
 
 
 [![T.E.A. Video](https://i.imgur.com/c53OGj1.png)](https://youtu.be/auhtaLp6oIc)
@@ -51,6 +51,6 @@ Figure 5. Distribution of target positions per target size, calculated for the 1
 
 Clayden, A. C., Fisher, R. B., & Nuthmann, A. (2020). On the relative (un)importance of foveal vision during letter search in naturalistic scenes. _Vision Research, 177,_ 41-55. https://doi.org/10.1016/j.visres.2020.07.005
 
-Nuthmann, A., Clayden, A. C., & Fisher, R. B. (2020). The effect of target salience and size in visual search within naturalistic scenes under degraded vision [Manuscript submitted for publication].
+Nuthmann, A., Clayden, A. C., & Fisher, R. B. (2021). The effect of target salience and size in visual search within naturalistic scenes under degraded vision. _Journal of Vision, 21_(4), 1-26. https://doi.org/10.1167/jov.21.4.2
 
-**Date of documentation: July 2020, author: Antje Nuthmann**
+**Date of documentation: July 2020, extended April 2021, author: Antje Nuthmann**
